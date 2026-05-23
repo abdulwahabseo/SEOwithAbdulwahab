@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdul Wahab SEO | Strategic SEO Partner</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root {
+  --navy:    #03080f;
+  --navy2:   #050f1c;
+  --navy3:   #081828;
+  --navy4:   #0c2035;
+  --navy5:   #102640;
+  --green:   #00e676;
+  --green2:  #00c853;
+  --gdim:    rgba(0,230,118,0.07);
+  --gborder: rgba(0,230,118,0.22);
+  --text:    #deeeff;
+  --text2:   #6e96ba;
+  --text3:   #354f68;
+  --bdr:     rgba(255,255,255,0.06);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Poppins',sans-serif;
+  background:var(--navy);
+  color:var(--text);
+  overflow-x:hidden;
+  line-height:1.7;
+}
+::-webkit-scrollbar{width:3px;}
+::-webkit-scrollbar-track{background:var(--navy);}
+::-webkit-scrollbar-thumb{background:var(--green2);border-radius:2px;}
+
+/* ── BACKGROUND GRADIENT ── */
+body::before{
+  content:'';
+  position:fixed;inset:0;z-index:-1;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(0,40,90,0.55) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 60% at 80% 60%, rgba(0,230,118,0.04) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 50% at 10% 90%, rgba(0,60,130,0.3) 0%, transparent 55%),
+    linear-gradient(180deg, #030d1c 0%, #03080f 100%);
+}
+
+/* ── NAVBAR ── */
+#navbar{
+  position:fixed;top:0;left:0;right:0;z-index:999;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.95rem 5%;
+  background:rgba(3,8,15,0.75);
+  backdrop-filter:blur(24px);
+  border-bottom:1px solid var(--bdr);
+  transition:all .3s;
+}
+#navbar.scrolled{background:rgba(3,8,15,0.97);}
+.nav-logo{
+  font-family:'Montserrat',sans-serif;
+  font-weight:800;font-size:1.2rem;
+  color:var(--text);text-decoration:none;
+}
+.nav-logo span{color:var(--green);}
+.nav-links{display:flex;align-items:center;gap:2rem;list-style:none;}
+.nav-links a{
+  color:var(--text2);text-decoration:none;
+  font-size:.8rem;font-weight:500;
+  letter-spacing:.07em;text-transform:uppercase;
+  transition:color .3s;position:relative;
+}
+.nav-links a::after{
+  content:'';position:absolute;bottom:-5px;left:0;right:0;
+  height:1px;background:var(--green);
+  transform:scaleX(0);transition:transform .3s;
+}
+.nav-links a:hover{color:var(--green);}
+.nav-links a:hover::after{transform:scaleX(1);}
+.nav-cta{
+  background:var(--green);color:var(--navy);
+  padding:.52rem 1.25rem;border-radius:7px;
+  font-size:.76rem;font-weight:700;
+  font-family:'Montserrat',sans-serif;
+  text-decoration:none;letter-spacing:.05em;text-transform:uppercase;
+  transition:all .3s;border:none;cursor:pointer;
+}
+.nav-cta:hover{background:#fff;transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,230,118,.28);}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px;}
+.hamburger span{width:22px;height:2px;background:var(--text);border-radius:2px;transition:all .3s;display:block;}
+.mob-nav{
+  display:none;position:fixed;top:62px;left:0;right:0;z-index:998;
+  background:rgba(3,8,15,.98);backdrop-filter:blur(22px);
+  border-bottom:1px solid var(--bdr);padding:1.5rem 5%;
+  flex-direction:column;gap:1.2rem;
+}
+.mob-nav.open{display:flex;}
+.mob-nav a{color:var(--text2);text-decoration:none;font-size:.88rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;transition:color .3s;}
+.mob-nav a:hover{color:var(--green);}
+
+/* ── HERO ── */
+#home{
+  min-height:100vh;display:flex;align-items:center;
+  padding:8rem 5% 5rem;position:relative;overflow:hidden;
+}
+.grid-bg{
+  position:absolute;inset:0;z-index:0;
+  background-image:
+    linear-gradient(rgba(0,100,255,.03) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(0,100,255,.03) 1px,transparent 1px);
+  background-size:70px 70px;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:4rem;align-items:center;
+  width:100%;max-width:1200px;margin:0 auto;
+}
+.hero-left{display:flex;flex-direction:column;gap:1.5rem;}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--gdim);border:1px solid var(--gborder);
+  padding:5px 15px;border-radius:100px;
+  font-size:.71rem;font-weight:700;color:var(--green);
+  letter-spacing:.1em;text-transform:uppercase;width:fit-content;
+}
+.bdot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.35;transform:scale(.7);}}
+.hero-title{
+  font-family:'Montserrat',sans-serif;
+  font-size:clamp(2.1rem,4.2vw,3.5rem);
+  font-weight:900;line-height:1.1;color:var(--text);
+}
+.hero-title .hl{color:var(--green);}
+.hero-sub{font-size:.95rem;color:var(--text2);max-width:470px;line-height:1.9;}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;}
+.btn-green{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--green);color:var(--navy);
+  padding:.82rem 1.8rem;border-radius:9px;
+  font-size:.86rem;font-weight:700;
+  font-family:'Montserrat',sans-serif;
+  text-decoration:none;transition:all .3s;border:none;cursor:pointer;
+}
+.btn-green:hover{background:#fff;transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,230,118,.32);}
+.btn-ghost{
+  display:inline-flex;align-items:center;gap:8px;
+  background:transparent;color:var(--text);
+  border:1px solid var(--bdr);padding:.82rem 1.8rem;border-radius:9px;
+  font-size:.86rem;font-weight:500;
+  font-family:'Poppins',sans-serif;
+  text-decoration:none;transition:all .3s;
+}
+.btn-ghost:hover{border-color:var(--green);color:var(--green);transform:translateY(-3px);}
+.social-row{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap;}
+.soc-btn{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:.5rem 1rem;border-radius:8px;
+  border:1px solid var(--bdr);font-size:.78rem;
+  font-weight:600;font-family:'Poppins',sans-serif;
+  text-decoration:none;color:var(--text2);
+  transition:all .3s;background:rgba(255,255,255,.025);
+}
+.soc-btn:hover{transform:translateY(-3px);}
+.soc-btn.li:hover{border-color:#0a66c2;color:#0a66c2;background:rgba(10,102,194,.08);}
+.soc-btn.wa:hover{border-color:#25d366;color:#25d366;background:rgba(37,211,102,.08);}
+.soc-btn.up:hover{border-color:#6fda44;color:#6fda44;background:rgba(111,218,68,.08);}
+
+/* ── HERO RIGHT / PHOTO ── */
+.hero-right{display:flex;justify-content:center;align-items:center;position:relative;}
+.profile-wrap{position:relative;width:300px;height:360px;}
+/* spinning ring */
+.p-ring{
+  position:absolute;inset:-20px;
+  border-radius:30px;
+  border:1.5px solid transparent;
+  background:linear-gradient(var(--navy),var(--navy)) padding-box,
+             linear-gradient(135deg,var(--green),transparent 50%,var(--green2)) border-box;
+  animation:spin-ring 6s linear infinite;
+}
+.p-ring2{
+  position:absolute;inset:-32px;
+  border-radius:36px;
+  border:1px solid transparent;
+  background:linear-gradient(var(--navy),var(--navy)) padding-box,
+             linear-gradient(225deg,rgba(0,230,118,.3),transparent 50%,rgba(0,200,83,.2)) border-box;
+  animation:spin-ring 10s linear infinite reverse;
+}
+@keyframes spin-ring{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+.p-ring::before{
+  content:'';position:absolute;top:-4px;left:50%;
+  width:8px;height:8px;border-radius:50%;
+  background:var(--green);transform:translateX(-50%);
+  box-shadow:0 0 10px var(--green),0 0 20px var(--green);
+}
+.p-ring2::before{
+  content:'';position:absolute;bottom:-4px;right:20%;
+  width:6px;height:6px;border-radius:50%;
+  background:var(--green2);
+  box-shadow:0 0 8px var(--green2);
+}
+.profile-img{
+  width:100%;height:100%;object-fit:cover;
+  border-radius:22px;
+  border:2px solid rgba(0,230,118,.15);
+  position:relative;z-index:1;
+}
+.float-card{
+  position:absolute;z-index:2;
+  background:rgba(5,15,28,.95);border:1px solid var(--gborder);
+  border-radius:13px;padding:10px 14px;
+  backdrop-filter:blur(12px);
+}
+.fc-l{bottom:-16px;left:-28px;animation:fl 3.2s ease-in-out infinite;}
+.fc-r{top:-16px;right:-28px;animation:fl 3.2s ease-in-out infinite 1.6s;}
+@keyframes fl{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+.fc-num{font-family:'Montserrat',sans-serif;font-size:1.2rem;font-weight:800;color:var(--green);}
+.fc-lbl{font-size:.67rem;color:var(--text2);font-weight:500;margin-top:1px;}
+
+/* ── SECTION COMMONS ── */
+section{padding:6rem 5%;}
+.wrap{max-width:1200px;margin:0 auto;}
+.sec-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  color:var(--green);font-size:.69rem;font-weight:700;
+  letter-spacing:.18em;text-transform:uppercase;margin-bottom:.9rem;
+}
+.sec-tag::before{content:'';width:22px;height:1px;background:var(--green);}
+.sec-title{
+  font-family:'Montserrat',sans-serif;
+  font-size:clamp(1.7rem,3vw,2.6rem);
+  font-weight:800;line-height:1.18;color:var(--text);margin-bottom:.9rem;
+}
+.sec-title span{color:var(--green);}
+.sec-sub{color:var(--text2);max-width:550px;line-height:1.9;margin-bottom:3rem;font-size:.92rem;}
+
+/* ── ABOUT ── */
+#about{background:rgba(5,12,22,.6);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:start;}
+.about-text p{color:var(--text2);line-height:1.95;margin-bottom:1.1rem;font-size:.91rem;}
+.about-text strong{color:var(--green);font-weight:600;}
+.hi-list{display:flex;flex-direction:column;gap:.85rem;margin-top:1.8rem;}
+.hi-item{
+  display:flex;align-items:flex-start;gap:11px;
+  padding:.9rem 1.1rem;
+  background:var(--gdim);border:1px solid var(--gborder);border-radius:11px;
+  transition:all .3s;
+}
+.hi-item:hover{background:rgba(0,230,118,.11);transform:translateX(5px);}
+.hi-dot{width:8px;height:8px;border-radius:50%;background:var(--green);flex-shrink:0;margin-top:6px;}
+.hi-t{font-size:.84rem;font-weight:600;color:var(--text);margin-bottom:2px;font-family:'Montserrat',sans-serif;}
+.hi-d{font-size:.78rem;color:var(--text2);line-height:1.6;}
+.toolbox{background:rgba(8,24,40,.8);border:1px solid var(--bdr);border-radius:16px;padding:1.5rem;}
+.toolbox-lbl{font-size:.69rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--text2);margin-bottom:.8rem;font-family:'Montserrat',sans-serif;}
+.tag-row{display:flex;flex-wrap:wrap;gap:7px;}
+.ttag{background:var(--navy4);border:1px solid var(--bdr);color:var(--text2);font-size:.75rem;font-weight:500;padding:5px 12px;border-radius:6px;transition:all .3s;cursor:default;}
+.ttag:hover{border-color:var(--green);color:var(--green);}
+.ntag{background:transparent;border:1px solid var(--bdr);color:var(--text3);font-size:.71rem;padding:4px 11px;border-radius:100px;}
+.ntag.bad{color:#e05a5a;border-color:rgba(224,90,90,.22);}
+.divider{border:none;border-top:1px solid rgba(255,255,255,.05);margin:1.2rem 0;}
+
+/* ── SERVICES ── */
+.srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.srv-card{
+  background:rgba(5,15,28,.85);border:1px solid var(--bdr);
+  border-radius:16px;padding:1.85rem;
+  transition:all .4s;position:relative;overflow:hidden;
+}
+.srv-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--green),transparent);
+  transform:scaleX(0);transition:transform .4s;
+}
+.srv-card:hover{border-color:var(--gborder);transform:translateY(-7px);background:rgba(8,24,40,.95);box-shadow:0 20px 40px rgba(0,0,0,.35);}
+.srv-card:hover::before{transform:scaleX(1);}
+.srv-icon{
+  width:48px;height:48px;border-radius:12px;
+  background:var(--gdim);border:1px solid var(--gborder);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.25rem;margin-bottom:1.15rem;color:var(--green);
+  transition:all .3s;
+}
+.srv-card:hover .srv-icon{background:rgba(0,230,118,.14);transform:scale(1.08);}
+.srv-name{font-family:'Montserrat',sans-serif;font-size:.98rem;font-weight:700;color:var(--text);margin-bottom:.65rem;}
+.srv-desc{font-size:.81rem;color:var(--text2);line-height:1.82;}
+.srv-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:1.1rem;}
+.stag{font-size:.68rem;padding:3px 9px;border-radius:100px;background:var(--gdim);color:var(--green);border:1px solid var(--gborder);font-weight:600;}
+
+/* ── PROJECTS ── */
+#projects{background:rgba(4,10,20,.7);}
+.prj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;}
+
+/* Client main card */
+.client-block{
+  background:rgba(5,15,28,.9);border:1px solid var(--bdr);
+  border-radius:18px;overflow:hidden;
+  transition:all .35s;
+}
+.client-block:hover{border-color:var(--gborder);box-shadow:0 20px 40px rgba(0,0,0,.3);}
+.client-header{
+  padding:1.4rem 1.6rem;
+  background:linear-gradient(135deg,rgba(0,230,118,.07),rgba(0,60,130,.12));
+  border-bottom:1px solid var(--bdr);
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.7rem;
+}
+.client-name{font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:800;color:var(--text);}
+.client-industry{
+  font-size:.67rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--green);background:var(--gdim);border:1px solid var(--gborder);
+  padding:4px 11px;border-radius:100px;
+}
+.client-body{padding:1.4rem 1.6rem;display:flex;flex-direction:column;gap:1.3rem;}
+
+/* sub-section inside client card */
+.link-section{}
+.ls-label{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:.67rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--text3);margin-bottom:.8rem;font-family:'Montserrat',sans-serif;
+}
+.ls-label i{color:var(--green);font-size:.75rem;}
+
+/* individual link item box */
+.link-item{
+  background:rgba(8,24,40,.7);border:1px solid var(--bdr);
+  border-radius:10px;padding:1rem 1.1rem;
+  margin-bottom:.7rem;transition:border-color .3s;
+}
+.link-item:last-child{margin-bottom:0;}
+.link-item:hover{border-color:rgba(0,230,118,.18);}
+.li-row{display:flex;flex-direction:column;gap:.35rem;}
+.li-meta{font-size:.73rem;color:var(--text3);display:flex;align-items:flex-start;gap:6px;line-height:1.5;}
+.li-meta i{color:var(--green2);font-size:.68rem;flex-shrink:0;margin-top:3px;}
+.li-meta span{color:var(--text2);}
+.li-meta strong{color:var(--text);font-weight:600;}
+.li-anchor{
+  display:inline-flex;align-items:center;gap:5px;
+  background:var(--gdim);border:1px solid var(--gborder);
+  border-radius:6px;padding:3px 10px;
+  font-size:.7rem;color:var(--green);font-weight:600;width:fit-content;margin-top:2px;
+}
+.li-link{
+  display:inline-flex;align-items:center;gap:6px;
+  color:var(--green);font-size:.76rem;font-weight:500;text-decoration:none;
+  transition:all .25s;margin-top:3px;
+}
+.li-link:hover{color:#fff;text-decoration:underline;}
+.li-link i{font-size:.65rem;}
+.insertion-detail{
+  font-size:.77rem;color:var(--text2);line-height:1.72;
+  font-style:italic;margin-top:.4rem;
+  padding-top:.5rem;border-top:1px solid rgba(255,255,255,.04);
+}
+.insertion-detail em{color:var(--green);font-style:normal;font-weight:600;}
+
+/* impact bar */
+.impact-bar{
+  background:var(--gdim);border:1px solid var(--gborder);
+  border-radius:9px;padding:.7rem 1rem;
+  font-size:.77rem;color:var(--text2);line-height:1.65;
+}
+.impact-bar i{color:var(--green);margin-right:5px;}
+
+/* ── NICHES ── */
+.niches-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.niche-card{
+  background:rgba(5,15,28,.8);border:1px solid var(--bdr);
+  border-radius:12px;padding:1.3rem 1rem;
+  display:flex;flex-direction:column;align-items:center;gap:.7rem;
+  text-align:center;transition:all .3s;cursor:default;
+}
+.niche-card:hover{border-color:var(--gborder);background:var(--gdim);transform:translateY(-4px);}
+.niche-card:hover .niche-icon{color:var(--green);transform:scale(1.15);}
+.niche-icon{font-size:1.5rem;color:var(--text2);transition:all .3s;}
+.niche-name{font-size:.8rem;font-weight:600;color:var(--text2);font-family:'Montserrat',sans-serif;transition:color .3s;}
+.niche-card:hover .niche-name{color:var(--green);}
+
+/* ── WORKFLOW ── */
+#workflow{background:rgba(4,10,20,.7);}
+.workflow-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.wf-card{
+  background:rgba(5,15,28,.85);border:1px solid var(--bdr);
+  border-radius:16px;padding:2rem;text-align:center;
+  transition:all .35s;
+}
+.wf-card:hover{border-color:var(--gborder);transform:translateY(-6px);}
+.wf-num{
+  width:52px;height:52px;border-radius:50%;
+  background:var(--gdim);border:2px solid var(--gborder);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Montserrat',sans-serif;font-size:1.1rem;font-weight:800;color:var(--green);
+  margin:0 auto 1.2rem;
+}
+.wf-title{font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:700;color:var(--text);margin-bottom:.6rem;}
+.wf-desc{font-size:.81rem;color:var(--text2);line-height:1.8;}
+
+/* ── CONTACT ── */
+.contact-center{text-align:center;max-width:560px;margin:0 auto 3rem;}
+.contact-cards{display:flex;justify-content:center;gap:1.3rem;flex-wrap:wrap;}
+.cc-card{
+  display:flex;flex-direction:column;align-items:center;gap:10px;
+  padding:2rem 2.4rem;
+  background:rgba(5,15,28,.85);border:1px solid var(--bdr);
+  border-radius:16px;text-decoration:none;color:var(--text);
+  transition:all .35s;min-width:175px;
+}
+.cc-card:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(0,0,0,.3);}
+.cc-card.li:hover{border-color:#0a66c2;background:rgba(10,102,194,.07);}
+.cc-card.wa:hover{border-color:#25d366;background:rgba(37,211,102,.07);}
+.cc-card.up:hover{border-color:#6fda44;background:rgba(111,218,68,.07);}
+.cc-card.em:hover{border-color:var(--green);background:var(--gdim);}
+.cc-icon{
+  width:52px;height:52px;border-radius:14px;
+  background:rgba(255,255,255,.04);border:1px solid var(--bdr);
+  display:flex;align-items:center;justify-content:center;font-size:1.4rem;transition:all .3s;
+}
+.cc-card:hover .cc-icon{transform:scale(1.1);}
+.cc-icon .fa-linkedin{color:#0a66c2;}
+.cc-icon .fa-whatsapp{color:#25d366;}
+.cc-icon .fa-upwork{color:#6fda44;}
+.cc-icon .fa-envelope{color:var(--green);}
+.cc-lbl{font-size:.69rem;color:var(--text3);font-weight:500;letter-spacing:.08em;text-transform:uppercase;}
+.cc-val{font-size:.83rem;font-weight:600;color:var(--text);}
+
+/* ── FOOTER ── */
+footer{
+  background:rgba(2,6,12,.9);border-top:1px solid var(--bdr);
+  padding:3rem 5% 2rem;
+}
+.footer-inner{
+  max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:3rem;
+  padding-bottom:2rem;border-bottom:1px solid var(--bdr);
+}
+.f-logo{font-family:'Montserrat',sans-serif;font-size:1.1rem;font-weight:800;color:var(--text);margin-bottom:.8rem;}
+.f-logo span{color:var(--green);}
+.f-slogan{font-size:.79rem;color:var(--text2);line-height:1.75;max-width:260px;}
+.f-social{display:flex;gap:.55rem;margin-top:1.2rem;}
+.f-soc{
+  width:36px;height:36px;border-radius:8px;border:1px solid var(--bdr);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--text2);text-decoration:none;font-size:.9rem;transition:all .3s;
+}
+.f-soc:hover{transform:translateY(-3px);}
+.f-soc.li:hover{border-color:#0a66c2;color:#0a66c2;background:rgba(10,102,194,.1);}
+.f-soc.wa:hover{border-color:#25d366;color:#25d366;background:rgba(37,211,102,.1);}
+.f-soc.up:hover{border-color:#6fda44;color:#6fda44;background:rgba(111,218,68,.1);}
+.f-col-title{font-family:'Montserrat',sans-serif;font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text2);margin-bottom:1rem;}
+.f-links{display:flex;flex-direction:column;gap:.6rem;}
+.f-links a{color:var(--text3);text-decoration:none;font-size:.81rem;transition:color .3s;}
+.f-links a:hover{color:var(--green);}
+.footer-bottom{
+  max-width:1200px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  padding-top:1.5rem;flex-wrap:wrap;gap:.5rem;
+}
+.f-copy{font-size:.74rem;color:var(--text3);}
+
+/* ── REVEAL ANIMATIONS ── */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+.reveal-left{opacity:0;transform:translateX(-28px);transition:opacity .75s ease,transform .75s ease;}
+.reveal-left.visible{opacity:1;transform:translateX(0);}
+.reveal-right{opacity:0;transform:translateX(28px);transition:opacity .75s ease,transform .75s ease;}
+.reveal-right.visible{opacity:1;transform:translateX(0);}
+
+/* ── RESPONSIVE ── */
+@media(max-width:980px){
+  .hero-inner{grid-template-columns:1fr;text-align:center;}
+  .hero-right{display:none;}
+  .hero-btns,.social-row{justify-content:center;}
+  .hero-badge{margin:0 auto;}
+  .hero-sub{margin:0 auto;}
+  .about-grid{grid-template-columns:1fr;gap:2.5rem;}
+  .srv-grid{grid-template-columns:1fr;}
+  .prj-grid{grid-template-columns:1fr;}
+  .niches-grid{grid-template-columns:repeat(3,1fr);}
+  .workflow-row{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr;gap:2rem;}
+  .nav-links,.nav-cta{display:none;}
+  .hamburger{display:flex;}
+}
+@media(max-width:600px){
+  section{padding:4rem 5%;}
+  .niches-grid{grid-template-columns:repeat(2,1fr);}
+  .contact-cards{flex-direction:column;align-items:center;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo">Abdul Wahab <span>SEO</span></a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#niches">Niches</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Let's Talk</a>
+  <button class="hamburger" onclick="toggleNav()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mob-nav" id="mob-nav">
+  <a href="#home" onclick="closeMob()">Home</a>
+  <a href="#about" onclick="closeMob()">About</a>
+  <a href="#services" onclick="closeMob()">Services</a>
+  <a href="#projects" onclick="closeMob()">Projects</a>
+  <a href="#niches" onclick="closeMob()">Niches</a>
+  <a href="#contact" onclick="closeMob()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="grid-bg"></div>
+  <div class="hero-inner">
+    <div class="hero-left reveal-left">
+      <div class="hero-badge"><div class="bdot"></div>Available for New Projects</div>
+      <h1 class="hero-title">
+        Helping Businesses Grow,<br>
+        <span class="hl">Build Authority</span><br>
+        &amp; Rank Higher
+      </h1>
+      <p class="hero-sub">I help businesses grow, build authority &amp; rank higher on Google through off-page SEO, strategic link building &amp; outreach partnerships.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-green"><i class="fa-solid fa-paper-plane"></i> Let's Talk About Your Project!</a>
+        <a href="#projects" class="btn-ghost"><i class="fa-solid fa-eye"></i> View My Work</a>
+      </div>
+      <div class="social-row">
+        <a href="https://www.linkedin.com/in/abdulwahab-seo/" class="soc-btn li" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+        <a href="https://wa.me/923232305638" class="soc-btn wa" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a href="https://www.upwork.com/freelancers/~01b0305d076445ca6e?mp_source=share" class="soc-btn up" target="_blank"><i class="fa-brands fa-upwork"></i> Upwork</a>
+      </div>
+    </div>
+    <div class="hero-right reveal-right">
+      <div class="profile-wrap">
+        <div class="p-ring2"></div>
+        <div class="p-ring"></div>
+        <img
+          src="https://lh3.googleusercontent.com/a/ACg8ocKjjtqOcjWCqLikoVxBn036wBHwS8evmBLnYOlGvQu5Z8eEXk0=s317-c-no"
+          alt="Abdul Wahab"
+          class="profile-img"
+          onerror="this.src='https://ui-avatars.com/api/?name=Abdul+Wahab&background=071525&color=00e676&size=400'"
+        >
+        <div class="float-card fc-l">
+          <div class="fc-num">2500+</div>
+          <div class="fc-lbl">Inventory Sites</div>
+        </div>
+        <div class="float-card fc-r">
+          <div class="fc-num" style="font-size:.9rem;">✓ White-Hat</div>
+          <div class="fc-lbl">Zero Spam Risk</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="reveal-left">
+        <div class="sec-tag">About Me</div>
+        <h2 class="sec-title">Strategic <span>SEO Partner</span></h2>
+        <div class="about-text">
+          <p>I help businesses grow their online authority, rank higher on search engines, and reach the right audience through <strong>strategic, white-hat link building</strong> and off-page SEO.</p>
+          <p>I personally handle outreach by connecting directly with site admins, editors, and link partners to secure relevant guest posts and contextual link insertions. Every placement is selected based on <strong>niche relevance, authority, and long-term SEO value</strong> — not just metrics.</p>
+          <p>I don't just sell backlinks; I take full responsibility for your organic growth through manual, high-precision outreach. <strong>My approach is simple: I treat your business like my own.</strong></p>
+          <p>While others focus on "Bulk Cheap Links," I focus on <strong>Relevance &amp; Context</strong>. My goal is long-term partnership where I handle the headache of Off-Page SEO completely.</p>
+        </div>
+        <div class="hi-list">
+          <div class="hi-item"><div class="hi-dot"></div><div><div class="hi-t">Pure Manual Outreach</div><div class="hi-d">No automation spam. I build relationships with real webmasters and editors.</div></div></div>
+          <div class="hi-item"><div class="hi-dot"></div><div><div class="hi-t">Contextual Precision</div><div class="hi-d">I read the content before inserting a link. Every placement is intentional and valuable.</div></div></div>
+          <div class="hi-item"><div class="hi-dot"></div><div><div class="hi-t">Zero Risk Policy</div><div class="hi-d">I strictly avoid Adult, Casino, and Gambling niches. White-hat only, always.</div></div></div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="toolbox">
+          <div class="toolbox-lbl">Tools I Use Daily</div>
+          <div class="tag-row">
+            <span class="ttag">Ahrefs</span><span class="ttag">SEMrush</span><span class="ttag">Moz</span>
+            <span class="ttag">Google Search Console</span><span class="ttag">Hunter.io</span>
+            <span class="ttag">BuzzStream</span><span class="ttag">Screaming Frog</span><span class="ttag">Pitchbox</span>
+          </div>
+          <hr class="divider">
+          <div class="toolbox-lbl">Niches I Work In</div>
+          <div class="tag-row">
+            <span class="ntag">SaaS</span><span class="ntag">Tech</span><span class="ntag">Health</span>
+            <span class="ntag">Finance</span><span class="ntag">Real Estate</span><span class="ntag">Lifestyle</span>
+            <span class="ntag">E-commerce</span><span class="ntag">Education</span><span class="ntag">AI</span><span class="ntag">Cybersecurity</span>
+          </div>
+          <hr class="divider">
+          <div class="toolbox-lbl" style="color:#e05a5a;">Niches I Avoid</div>
+          <div class="tag-row">
+            <span class="ntag bad">Adult</span><span class="ntag bad">Casino</span><span class="ntag bad">Gambling</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-tag">What I Offer</div>
+    <h2 class="sec-title">My Core <span>Off-Page SEO</span> Solutions</h2>
+    <p class="sec-sub">Strategic, white-hat link building that builds real authority — no shortcuts, no PBNs, no grey-hat tricks.</p>
+    <div class="srv-grid">
+      <div class="srv-card reveal">
+        <div class="srv-icon"><i class="fa-solid fa-pen-nib"></i></div>
+        <div class="srv-name">Strategic Content Placement (Guest Posts)</div>
+        <div class="srv-desc">I craft and secure high-quality guest posts on authoritative, niche-relevant websites. Each submission is strategically placed to drive organic traffic and establish your brand as an industry leader.</div>
+        <div class="srv-tags"><span class="stag">DR 30–90+</span><span class="stag">Niche Relevant</span><span class="stag">Dofollow</span></div>
+      </div>
+      <div class="srv-card reveal">
+        <div class="srv-icon"><i class="fa-solid fa-link"></i></div>
+        <div class="srv-name">Contextual Link Insertion (Niche Edits)</div>
+        <div class="srv-desc">Enhancing your backlink profile through contextual insertions. I find existing, relevant content on high-authority sites and strategically place your link within the content for maximum SEO value.</div>
+        <div class="srv-tags"><span class="stag">Fast Results</span><span class="stag">Contextual</span><span class="stag">White-Hat</span></div>
+      </div>
+      <div class="srv-card reveal">
+        <div class="srv-icon"><i class="fa-solid fa-handshake"></i></div>
+        <div class="srv-name">Advanced Link Building Outreach</div>
+        <div class="srv-desc">Beyond guest posts and niche edits, I execute comprehensive outreach — connecting with site administrators, editors, and influencers to secure diverse, white-hat link opportunities.</div>
+        <div class="srv-tags"><span class="stag">100% Manual</span><span class="stag">High Response Rate</span></div>
+      </div>
+      <div class="srv-card reveal">
+        <div class="srv-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+        <div class="srv-name">Competitor Backlink Analysis</div>
+        <div class="srv-desc">A deep dive into your competitors' backlink strategies. I identify their most valuable links and untapped opportunities to build a superior backlink profile for your business.</div>
+        <div class="srv-tags"><span class="stag">Ahrefs</span><span class="stag">Gap Analysis</span><span class="stag">Strategy</span></div>
+      </div>
+      <div class="srv-card reveal">
+        <div class="srv-icon"><i class="fa-solid fa-at"></i></div>
+        <div class="srv-name">Brand Mentions &amp; Citation Building</div>
+        <div class="srv-desc">Converting unlinked brand mentions into powerful backlinks. Also includes building strong local citations for enhanced local SEO presence and visibility.</div>
+        <div class="srv-tags"><span class="stag">Brand Authority</span><span class="stag">Local SEO</span></div>
+      </div>
+      <div class="srv-card reveal">
+        <div class="srv-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <div class="srv-name">Full SEO Backlink Audit</div>
+        <div class="srv-desc">Complete audit of your existing backlink profile — identifying toxic links, disavow strategy, and quick-win opportunities to improve your domain authority fast.</div>
+        <div class="srv-tags"><span class="stag">Detailed Report</span><span class="stag">Disavow</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-tag">Proof of Work</div>
+    <h2 class="sec-title">My <span>Success Stories</span></h2>
+    <p class="sec-sub">Detailed case studies of every placement — client site, host site, anchor text, and live link. Click any link to verify.</p>
+    <div class="prj-grid">
+
+      <!-- ── EIGHTVAPE ── -->
+      <div class="client-block reveal">
+        <div class="client-header">
+          <div>
+            <div class="client-name">EightVape</div>
+            <div style="font-size:.75rem;color:var(--text2);margin-top:2px;">eightvape.com</div>
+          </div>
+          <span class="client-industry">E-Commerce / Vape</span>
+        </div>
+        <div class="client-body">
+
+          <!-- Guest Posts -->
+          <div class="link-section">
+            <div class="ls-label"><i class="fa-solid fa-pen-nib"></i> Guest Posts (3)</div>
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-globe"></i><div><strong>Host:</strong> <span>cbdinstock.com</span></div></div>
+                <a href="https://www.cbdinstock.com/sub-ohm-vs-regular-vaping-whats-the-difference/" class="li-link" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Sub-Ohm vs Regular Vaping — What's the Difference?</a>
+              </div>
+            </div>
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-globe"></i><div><strong>Host:</strong> <span>ilevavape.com</span></div></div>
+                <a href="https://www.ilevavape.com/how-much-are-vape-taxes-across-the-u-s/" class="li-link" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> How Much Are Vape Taxes Across the U.S.?</a>
+              </div>
+            </div>
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-globe"></i><div><strong>Host:</strong> <span>vapeobservation.com</span></div></div>
+                <a href="https://vapeobservation.com/get-free-geek-bar-pulses-at-eightvape-limited-stock/" class="li-link" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Get Free Geek Bar Pulses at EightVape — Limited Stock</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Link Insertions -->
+          <div class="link-section">
+            <div class="ls-label"><i class="fa-solid fa-link"></i> Link Insertions (2)</div>
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-file-lines"></i><div><strong>Page:</strong> <span>metaapevape.com/product/disposable-rechargeable-vape/</span></div></div>
+                <div class="li-anchor"><i class="fa-solid fa-quote-left"></i> all disposables</div>
+                <div class="li-meta" style="margin-top:4px;"><i class="fa-solid fa-arrow-right"></i><div><strong>Destination:</strong> <a href="https://www.eightvape.com/collections/disposable-vape-pen" class="li-link" target="_blank" style="font-size:.73rem;">eightvape.com/collections/disposable-vape-pen <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div>
+              </div>
+            </div>
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-file-lines"></i><div><strong>Page:</strong> <span>metaapevape.com/product/nicotine-disposable-vapes/</span></div></div>
+                <div class="li-anchor"><i class="fa-solid fa-quote-left"></i> e-juice</div>
+                <div class="li-meta" style="margin-top:4px;"><i class="fa-solid fa-arrow-right"></i><div><strong>Destination:</strong> <a href="https://www.eightvape.com/collections/e-liquid" class="li-link" target="_blank" style="font-size:.73rem;">eightvape.com/collections/e-liquid <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="impact-bar"><i class="fa-solid fa-circle-check"></i>Bolstered domain authority, improved keyword rankings, enhanced brand trust across vape niche.</div>
+        </div>
+      </div>
+
+      <!-- ── ADOBE EXPRESS ── -->
+      <div class="client-block reveal">
+        <div class="client-header">
+          <div>
+            <div class="client-name">Adobe Express</div>
+            <div style="font-size:.75rem;color:var(--text2);margin-top:2px;">adobe.com</div>
+          </div>
+          <span class="client-industry">SaaS / Design</span>
+        </div>
+        <div class="client-body">
+          <div class="link-section">
+            <div class="ls-label"><i class="fa-solid fa-pen-nib"></i> Guest Post (1)</div>
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-globe"></i><div><strong>Host:</strong> <span>challengemagazine.com</span></div></div>
+                <a href="https://www.challengemagazine.com/lifestyle/how-to-plan-an-unforgettable-party-from-start-to-finish/" class="li-link" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> How to Plan an Unforgettable Party From Start to Finish</a>
+                <div class="insertion-detail"><strong>Strategy:</strong> Lifestyle Integration — Seamless placement within a high-traffic party planning guide, linking Adobe Express tools naturally within the content context.</div>
+              </div>
+            </div>
+          </div>
+          <div class="impact-bar"><i class="fa-solid fa-circle-check"></i>Enhanced brand perception, expanded audience reach in lifestyle segment.</div>
+        </div>
+      </div>
+
+      <!-- ── SPACESHIP ── -->
+      <div class="client-block reveal">
+        <div class="client-header">
+          <div>
+            <div class="client-name">Spaceship.com</div>
+            <div style="font-size:.75rem;color:var(--text2);margin-top:2px;">spaceship.com/vpn/</div>
+          </div>
+          <span class="client-industry">Tech / Hosting</span>
+        </div>
+        <div class="client-body">
+          <div class="link-section">
+            <div class="ls-label"><i class="fa-solid fa-link"></i> Link Insertion (1)</div>
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-file-lines"></i><div><strong>Host Page:</strong> <a href="https://ultahost.com/blog/vps-vs-vpn/" class="li-link" target="_blank" style="font-size:.73rem;">ultahost.com/blog/vps-vs-vpn/ <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div>
+                <div class="li-anchor"><i class="fa-solid fa-quote-left"></i> VPNs offer users secure browsing</div>
+                <div class="li-meta" style="margin-top:4px;"><i class="fa-solid fa-arrow-right"></i><div><strong>Destination:</strong> <a href="https://www.spaceship.com/vpn/" class="li-link" target="_blank" style="font-size:.73rem;">spaceship.com/vpn/ <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div>
+                <div class="insertion-detail"><strong>Context:</strong> Inserted into a VPS vs VPN comparison guide — high niche relevance with strong contextual alignment.</div>
+              </div>
+            </div>
+          </div>
+          <div class="impact-bar"><i class="fa-solid fa-circle-check"></i>Increased contextual visibility and referral traffic for target VPN keywords.</div>
+        </div>
+      </div>
+
+      <!-- ── MYSTERIUMVPN ── -->
+      <div class="client-block reveal">
+        <div class="client-header">
+          <div>
+            <div class="client-name">MysteriumVPN</div>
+            <div style="font-size:.75rem;color:var(--text2);margin-top:2px;">mysteriumvpn.com</div>
+          </div>
+          <span class="client-industry">Cybersecurity / VPN</span>
+        </div>
+        <div class="client-body">
+          <div class="link-section">
+            <div class="ls-label"><i class="fa-solid fa-link"></i> Link Insertions (4 Placements)</div>
+
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-file-lines"></i><div><strong>Host Page:</strong> <a href="https://www.spacebring.com/blog/tips/start-coworking-space" class="li-link" target="_blank" style="font-size:.73rem;">spacebring.com — Start Coworking Space Guide <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div>
+                <div class="li-anchor"><i class="fa-solid fa-quote-left"></i> residential VPN</div>
+                <div class="li-meta" style="margin-top:4px;"><i class="fa-solid fa-arrow-right"></i><div><strong>Destination:</strong> <span>mysteriumvpn.com/residential-vpn</span></div></div>
+                <div class="insertion-detail"><em>Added after:</em> "High-speed internet: Get the best business-grade internet you can afford." → <em>"Also a residential VPN adds privacy and security on shared Wi-Fi."</em></div>
+              </div>
+            </div>
+
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-file-lines"></i><div><strong>Host Page:</strong> <a href="https://insighto.ai/blog/white-label-digital-products/" class="li-link" target="_blank" style="font-size:.73rem;">insighto.ai — White Label Digital Products <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div>
+                <div class="li-anchor"><i class="fa-solid fa-quote-left"></i> residential VPN</div>
+                <div class="li-meta" style="margin-top:4px;"><i class="fa-solid fa-arrow-right"></i><div><strong>Destination:</strong> <span>mysteriumvpn.com/residential-vpn</span></div></div>
+                <div class="insertion-detail"><em>Edited sentence to include:</em> "...or even specialized options such as a <em>residential VPN</em> for improved anonymity and harder-to-detect IP addresses."</div>
+              </div>
+            </div>
+
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-file-lines"></i><div><strong>Host Page:</strong> <a href="https://ultahost.com/blog/vps-vs-vpn/" class="li-link" target="_blank" style="font-size:.73rem;">ultahost.com/blog/vps-vs-vpn/ <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div>
+                <div class="li-anchor"><i class="fa-solid fa-quote-left"></i> VPN for iPhone</div>
+                <div class="li-meta" style="margin-top:4px;"><i class="fa-solid fa-arrow-right"></i><div><strong>Destination:</strong> <span>mysteriumvpn.com/downloads/vpn-ios</span></div></div>
+                <div class="insertion-detail"><em>Added:</em> "For users on Apple devices, choosing a dedicated <em>VPN for iPhone</em> ensures optimized performance, strong encryption, and seamless integration with iOS security features."</div>
+              </div>
+            </div>
+
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-file-lines"></i><div><strong>Host Page:</strong> <a href="https://algoscale.com/blog/ai-powered-data-protection/" class="li-link" target="_blank" style="font-size:.73rem;">algoscale.com — AI-Powered Data Protection <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div>
+                <div class="li-anchor"><i class="fa-solid fa-quote-left"></i> VPN for Texas</div>
+                <div class="li-meta" style="margin-top:4px;"><i class="fa-solid fa-arrow-right"></i><div><strong>Destination:</strong> <span>mysteriumvpn.com/locations/usa-vpn/vpn-for-texas</span></div></div>
+                <div class="insertion-detail"><em>Added:</em> "For organizations operating under region-specific regulations, using a <em>VPN for Texas</em> can help ensure secure, compliant access to sensitive business systems."</div>
+              </div>
+            </div>
+
+          </div>
+          <div class="impact-bar"><i class="fa-solid fa-circle-check"></i>Strengthened backlink profile across 4 high-authority domains, improved visibility for location-specific and product keywords.</div>
+        </div>
+      </div>
+
+      <!-- ── ITEXUS ── -->
+      <div class="client-block reveal">
+        <div class="client-header">
+          <div>
+            <div class="client-name">ITEXUS</div>
+            <div style="font-size:.75rem;color:var(--text2);margin-top:2px;">itexus.com</div>
+          </div>
+          <span class="client-industry">Fintech / Software Dev</span>
+        </div>
+        <div class="client-body">
+          <div class="link-section">
+            <div class="ls-label"><i class="fa-solid fa-pen-nib"></i> Guest Post (1)</div>
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-globe"></i><div><strong>Host:</strong> <span>techround.co.uk</span></div></div>
+                <a href="https://techround.co.uk/finance/how-choose-fintech-software-development-partner-build-secure-scale-product/" class="li-link" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> How to Choose a Fintech Software Development Partner</a>
+              </div>
+            </div>
+          </div>
+          <div class="link-section">
+            <div class="ls-label"><i class="fa-solid fa-link"></i> Link Insertion (1)</div>
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-file-lines"></i><div><strong>Host Page:</strong> <a href="https://www.larksuite.com/en_us/blog/ai-development-companies-for-enterprise-implementation" class="li-link" target="_blank" style="font-size:.73rem;">larksuite.com — AI Development Companies for Enterprise <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div>
+                <div class="li-anchor"><i class="fa-solid fa-quote-left"></i> fintech software development company</div>
+                <div class="li-meta" style="margin-top:4px;"><i class="fa-solid fa-arrow-right"></i><div><strong>Destination:</strong> <a href="https://itexus.com/" class="li-link" target="_blank" style="font-size:.73rem;">itexus.com <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div>
+                <div class="insertion-detail"><em>Added paragraph:</em> "Among all sectors embracing enterprise AI, financial technology requires the most specialized approach... companies increasingly rely on a trusted <em>fintech software development company</em> to build intelligent, compliance-ready solutions."</div>
+              </div>
+            </div>
+          </div>
+          <div class="impact-bar"><i class="fa-solid fa-circle-check"></i>Positioned ITEXUS as a trusted fintech expert, drove relevant qualified traffic from high-authority domains.</div>
+        </div>
+      </div>
+
+      <!-- ── SINTRA AI ── -->
+      <div class="client-block reveal">
+        <div class="client-header">
+          <div>
+            <div class="client-name">Sintra AI</div>
+            <div style="font-size:.75rem;color:var(--text2);margin-top:2px;">sintra.ai</div>
+          </div>
+          <span class="client-industry">AI / SaaS</span>
+        </div>
+        <div class="client-body">
+          <div class="link-section">
+            <div class="ls-label"><i class="fa-solid fa-link"></i> Link Insertion (1)</div>
+            <div class="link-item">
+              <div class="li-row">
+                <div class="li-meta"><i class="fa-solid fa-file-lines"></i><div><strong>Host Page:</strong> <a href="https://algoscale.com/blog/building-your-own-virtual-assistant-using-python/" class="li-link" target="_blank" style="font-size:.73rem;">algoscale.com — Building Your Own Virtual Assistant <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div>
+                <div class="li-anchor"><i class="fa-solid fa-quote-left"></i> Sintra's Vizzy</div>
+                <div class="li-meta" style="margin-top:4px;"><i class="fa-solid fa-arrow-right"></i><div><strong>Destination:</strong> <span>sintra.ai/vizzy</span></div></div>
+                <div class="insertion-detail"><em>Strategy — "Tip Box" Insertion:</em> "Tip: If building your own assistant feels like too much work, <em>Sintra's Vizzy</em> is a ready-to-use virtual AI assistant..."</div>
+              </div>
+            </div>
+          </div>
+          <div class="impact-bar"><i class="fa-solid fa-circle-check"></i>Boosted brand visibility in the AI/SaaS niche with a highly relevant, high-authority editorial placement.</div>
+        </div>
+      </div>
+
+    </div><!-- end prj-grid -->
+  </div>
+</section>
+
+<!-- NICHES -->
+<section id="niches">
+  <div class="wrap">
+    <div class="sec-tag">Industries</div>
+    <h2 class="sec-title">Niches I <span>Cover</span></h2>
+    <p class="sec-sub">My expertise spans a wide range of industries, delivering tailored off-page SEO strategies for diverse business needs.</p>
+    <div class="niches-grid">
+      <div class="niche-card reveal"><div class="niche-icon"><i class="fa-solid fa-shirt"></i></div><div class="niche-name">Fashion</div></div>
+      <div class="niche-card reveal"><div class="niche-icon"><i class="fa-solid fa-plane"></i></div><div class="niche-name">Travel</div></div>
+      <div class="niche-card reveal"><div class="niche-icon"><i class="fa-solid fa-cart-shopping"></i></div><div class="niche-name">E-Commerce</div></div>
+      <div class="niche-card reveal"><div class="niche-icon"><i class="fa-solid fa-microchip"></i></div><div class="niche-name">Tech</div></div>
+      <div class="niche-card reveal"><div class="niche-icon"><i class="fa-solid fa-coins"></i></div><div class="niche-name">Finance</div></div>
+      <div class="niche-card reveal"><div class="niche-icon"><i class="fa-solid fa-house"></i></div><div class="niche-name">Real Estate</div></div>
+      <div class="niche-card reveal"><div class="niche-icon"><i class="fa-solid fa-graduation-cap"></i></div><div class="niche-name">Education</div></div>
+      <div class="niche-card reveal"><div class="niche-icon"><i class="fa-solid fa-cloud"></i></div><div class="niche-name">SaaS</div></div>
+      <div class="niche-card reveal"><div class="niche-icon"><i class="fa-solid fa-bullhorn"></i></div><div class="niche-name">Marketing</div></div>
+      <div class="niche-card reveal"><div class="niche-icon"><i class="fa-solid fa-robot"></i></div><div class="niche-name">AI</div></div>
+      <div class="niche-card reveal"><div class="niche-icon"><i class="fa-solid fa-shield-halved"></i></div><div class="niche-name">Cybersecurity</div></div>
+      <div class="niche-card reveal"><div class="niche-icon"><i class="fa-solid fa-code"></i></div><div class="niche-name">Web Development</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKFLOW -->
+<section id="workflow">
+  <div class="wrap">
+    <div class="sec-tag">How I Work</div>
+    <h2 class="sec-title">My <span>Workflow</span></h2>
+    <p class="sec-sub">A transparent, proven 3-step process that delivers consistent, high-quality results for every client.</p>
+    <div class="workflow-row">
+      <div class="wf-card reveal">
+        <div class="wf-num">01</div>
+        <div class="wf-title">Audit &amp; Strategy</div>
+        <div class="wf-desc">I analyze your current backlink profile and competitors to find the best link gaps and build a custom outreach strategy aligned with your goals.</div>
+      </div>
+      <div class="wf-card reveal">
+        <div class="wf-num">02</div>
+        <div class="wf-title">Manual Outreach</div>
+        <div class="wf-desc">I contact real site owners and editors personally. No automated spam. 100% human connection for maximum response rate and quality placements.</div>
+      </div>
+      <div class="wf-card reveal">
+        <div class="wf-num">03</div>
+        <div class="wf-title">Placement &amp; Report</div>
+        <div class="wf-desc">Content is written or edited to fit your link naturally and contextually. You receive a detailed report with live links and full metrics for every placement.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-center reveal">
+      <div class="sec-tag" style="justify-content:center;">Get In Touch</div>
+      <h2 class="sec-title" style="text-align:center;">Let's <span>Connect!</span></h2>
+      <p style="color:var(--text2);line-height:1.9;font-size:.92rem;">Ready to elevate your online presence? I'm currently accepting new clients. Reach out for a free consultation — I'll get back to you within 24 hours.</p>
+    </div>
+    <div class="contact-cards">
+      <a href="https://www.linkedin.com/in/abdulwahab-seo/" class="cc-card li reveal" target="_blank">
+        <div class="cc-icon"><i class="fa-brands fa-linkedin"></i></div>
+        <div class="cc-lbl">LinkedIn</div>
+        <div class="cc-val">abdulwahab-seo</div>
+      </a>
+      <a href="https://wa.me/923232305638" class="cc-card wa reveal" target="_blank">
+        <div class="cc-icon"><i class="fa-brands fa-whatsapp"></i></div>
+        <div class="cc-lbl">WhatsApp</div>
+        <div class="cc-val">+92 323 230 5638</div>
+      </a>
+      <a href="https://www.upwork.com/freelancers/~01b0305d076445ca6e?mp_source=share" class="cc-card up reveal" target="_blank">
+        <div class="cc-icon"><i class="fa-brands fa-upwork"></i></div>
+        <div class="cc-lbl">Upwork</div>
+        <div class="cc-val">View Profile</div>
+      </a>
+      <a href="mailto:abdulwahabseo01@gmail.com" class="cc-card em reveal">
+        <div class="cc-icon"><i class="fa-solid fa-envelope"></i></div>
+        <div class="cc-lbl">Email</div>
+        <div class="cc-val">abdulwahabseo01@gmail.com</div>
+      </a>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem;" class="reveal">
+      <a href="mailto:abdulwahabseo01@gmail.com" class="btn-green"><i class="fa-solid fa-paper-plane"></i> Get a Free SEO Consultation!</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="f-logo">Abdul Wahab <span>SEO</span></div>
+      <p class="f-slogan">Strategic SEO, Measurable Growth: Your Online Success, My Priority.</p>
+      <div class="f-social">
+        <a href="https://www.linkedin.com/in/abdulwahab-seo/" class="f-soc li" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://wa.me/923232305638" class="f-soc wa" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://www.upwork.com/freelancers/~01b0305d076445ca6e?mp_source=share" class="f-soc up" target="_blank"><i class="fa-brands fa-upwork"></i></a>
+      </div>
+    </div>
+    <div>
+      <div class="f-col-title">Quick Links</div>
+      <div class="f-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#niches">Niches</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div>
+      <div class="f-col-title">Contact</div>
+      <div class="f-links">
+        <a href="mailto:abdulwahabseo01@gmail.com"><i class="fa-solid fa-envelope" style="margin-right:6px;color:var(--green);"></i>abdulwahabseo01@gmail.com</a>
+        <a href="https://wa.me/923232305638" target="_blank"><i class="fa-brands fa-whatsapp" style="margin-right:6px;color:#25d366;"></i>+92 323 230 5638</a>
+        <a href="https://www.linkedin.com/in/abdulwahab-seo/" target="_blank"><i class="fa-brands fa-linkedin" style="margin-right:6px;color:#0a66c2;"></i>LinkedIn Profile</a>
+        <a href="https://www.upwork.com/freelancers/~01b0305d076445ca6e" target="_blank"><i class="fa-brands fa-upwork" style="margin-right:6px;color:#6fda44;"></i>Upwork Profile</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="f-copy">© 2024 Abdul Wahab SEO. All rights reserved.</div>
+    <div class="f-copy" style="color:var(--green);font-weight:500;">Strategic SEO, Measurable Growth.</div>
+  </div>
+</footer>
+
+<script>
+// SCROLL REVEAL
+const obs = new IntersectionObserver(entries => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) setTimeout(() => e.target.classList.add('visible'), i * 80);
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => obs.observe(el));
+
+// NAV
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+});
+function toggleNav() { document.getElementById('mob-nav').classList.toggle('open'); }
+function closeMob() { document.getElementById('mob-nav').classList.remove('open'); }
+</script>
+</body>
+</html>
